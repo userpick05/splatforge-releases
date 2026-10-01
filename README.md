@@ -28,7 +28,7 @@ when missing.
 ## Updates
 
 The app checks this page on launch and tells you when a newer version exists.
-Its Download button opens the latest release here. To get the installer itself,
+Its Download button opens the latest release: on this page for copies up to 0.27.1, on the private installers page from 0.29.0 on. To get the installer itself,
 ask the author for access (see **Download** above).
 
 ## About
